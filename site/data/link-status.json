@@ -1,12 +1,11 @@
 {
-  "updated": "2026-11-24T00:33:46.876Z",
+  "updated": "2026-12-01T03:26:43.423Z",
   "checked": 637,
   "dead": [
+    "https://mathcamp.simis.cn/index.html",
     "https://www.gutenberg.org/",
     "https://www.redcrossblood.org/hosting-a-blood-drive/leaders-save-lives.html",
     "https://www.spaceappschallenge.org/"
   ],
-  "suspect": [
-    "https://mathcamp.simis.cn/index.html"
-  ]
+  "suspect": []
 }
