@@ -8,29 +8,6 @@ X-WR-CALDESC:Academic competition deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:comp-scholastic-art-writing-awards-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline in December: Scholastic Art & Writing Awards
-DESCRIPTION:Competition · Solo\nDeadline listed as: December (exact day va
- ries\, check the site)\nhttps://www.artandwriting.org/\nMore deadlines: ht
- tps://stdnt.xyz/#deadlines
-URL:https://www.artandwriting.org/
-CATEGORIES:Competition
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in December: Scholastic Art & Writing Awards
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in December: Scholastic Art & Writing Awards
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:comp-mathcounts-competition-series-20261215@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -398,6 +375,29 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: Samsung Solve for Tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:comp-scholastic-art-writing-awards-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline in December: Scholastic Art & Writing Awards
+DESCRIPTION:Competition · Solo\nDeadline listed as: December (exact day va
+ ries\, check the site)\nhttps://www.artandwriting.org/\nMore deadlines: ht
+ tps://stdnt.xyz/#deadlines
+URL:https://www.artandwriting.org/
+CATEGORIES:Competition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in December: Scholastic Art & Writing Awards
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in December: Scholastic Art & Writing Awards
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

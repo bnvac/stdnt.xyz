@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T17:12:36.869Z",
+  "updated": "2026-12-02T01:01:08.280Z",
   "source": "hackathons.hackclub.com API + curated MLH",
   "count": 14,
   "events": [
@@ -25,19 +25,6 @@
       "region": "Ontario",
       "country": "Canada",
       "cc": "CA",
-      "format": "in-person",
-      "source": "Hack Club",
-      "hs": true
-    },
-    {
-      "name": "Mango Hacks",
-      "url": "https://mangohacks.ecily.org",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "city": "Pleasanton",
-      "region": "California",
-      "country": "United States",
-      "cc": "US",
       "format": "in-person",
       "source": "Hack Club",
       "hs": true
@@ -87,6 +74,19 @@
       "start": "2027-01-23",
       "end": "2027-01-24",
       "city": "San Francisco",
+      "region": "California",
+      "country": "United States",
+      "cc": "US",
+      "format": "in-person",
+      "source": "Hack Club",
+      "hs": true
+    },
+    {
+      "name": "Mango Hacks",
+      "url": "https://mangohacks.ecily.org",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "city": "Pleasanton",
       "region": "California",
       "country": "United States",
       "cc": "US",

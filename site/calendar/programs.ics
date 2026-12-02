@@ -8,147 +8,6 @@ X-WR-CALDESC:STEM summer program and internship deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:prog-bbg-garden-apprenticeship-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: BBG Garden Apprenticeship
-DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.bbg.org/le
- arn/gap\nMore deadlines: https://stdnt.xyz/#deadlines
-URL:https://www.bbg.org/learn/gap
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: BBG Garden Apprenticeship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: BBG Garden Apprenticeship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-borlaug-ruan-international-internship-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Borlaug-Ruan International Internship
-DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.worldfoodp
- rize.org/en/youth_programs/borlaugruan_international_internship/\nMore dea
- dlines: https://stdnt.xyz/#deadlines
-URL:https://www.worldfoodprize.org/en/youth_programs/borlaugruan_internatio
- nal_internship/
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Borlaug-Ruan International Internship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Borlaug-Ruan International Internship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-harvard-yes-for-cure-25-yr-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Harvard YES for CURE (2.5 yr)
-DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.dfhcc.harv
- ard.edu/research/cancer-disparities/students/yes-for-cure\nMore deadlines:
-  https://stdnt.xyz/#deadlines
-URL:https://www.dfhcc.harvard.edu/research/cancer-disparities/students/yes-
- for-cure
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Harvard YES for CURE (2.5 yr)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Harvard YES for CURE (2.5 yr)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-research-science-institute-rsi-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Research Science Institute (RSI)
-DESCRIPTION:Program · Free (Fully Funded)\nDeadline listed as: December 1\
- nhttps://www.cee.org/programs/apply-rsi\nMore deadlines: https://stdnt.xyz
- /#deadlines
-URL:https://www.cee.org/programs/apply-rsi
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Research Science Institute (RSI)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Research Science Institute (RSI)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-the-franklin-institute-stem-scholars-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: The Franklin Institute STEM Scholars
-DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://fi.edu/en/scie
- nce-and-education/stem-scholars#10\nMore deadlines: https://stdnt.xyz/#dea
- dlines
-URL:https://fi.edu/en/science-and-education/stem-scholars#10
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: The Franklin Institute STEM Scholars
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: The Franklin Institute STEM Scholars
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-yes-in-the-heights-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: YES in THE HEIGHTS
-DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.cancer.col
- umbia.edu/education/educational-opportunities/high-school-and-undergraduat
- e-programs/yes-heights-program\nMore deadlines: https://stdnt.xyz/#deadlin
- es
-URL:https://www.cancer.columbia.edu/education/educational-opportunities/hig
- h-school-and-undergraduate-programs/yes-heights-program
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: YES in THE HEIGHTS
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: YES in THE HEIGHTS
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:prog-partnership-for-scientific-inquiry-20261205@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261205
@@ -2582,6 +2441,147 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: SEAP (Science & Engineering Apprenticeship Program)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-bbg-garden-apprenticeship-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: BBG Garden Apprenticeship
+DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.bbg.org/le
+ arn/gap\nMore deadlines: https://stdnt.xyz/#deadlines
+URL:https://www.bbg.org/learn/gap
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: BBG Garden Apprenticeship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: BBG Garden Apprenticeship
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-borlaug-ruan-international-internship-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Borlaug-Ruan International Internship
+DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.worldfoodp
+ rize.org/en/youth_programs/borlaugruan_international_internship/\nMore dea
+ dlines: https://stdnt.xyz/#deadlines
+URL:https://www.worldfoodprize.org/en/youth_programs/borlaugruan_internatio
+ nal_internship/
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Borlaug-Ruan International Internship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Borlaug-Ruan International Internship
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-harvard-yes-for-cure-25-yr-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Harvard YES for CURE (2.5 yr)
+DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.dfhcc.harv
+ ard.edu/research/cancer-disparities/students/yes-for-cure\nMore deadlines:
+  https://stdnt.xyz/#deadlines
+URL:https://www.dfhcc.harvard.edu/research/cancer-disparities/students/yes-
+ for-cure
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Harvard YES for CURE (2.5 yr)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Harvard YES for CURE (2.5 yr)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-research-science-institute-rsi-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Research Science Institute (RSI)
+DESCRIPTION:Program · Free (Fully Funded)\nDeadline listed as: December 1\
+ nhttps://www.cee.org/programs/apply-rsi\nMore deadlines: https://stdnt.xyz
+ /#deadlines
+URL:https://www.cee.org/programs/apply-rsi
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Research Science Institute (RSI)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Research Science Institute (RSI)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-the-franklin-institute-stem-scholars-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: The Franklin Institute STEM Scholars
+DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://fi.edu/en/scie
+ nce-and-education/stem-scholars#10\nMore deadlines: https://stdnt.xyz/#dea
+ dlines
+URL:https://fi.edu/en/science-and-education/stem-scholars#10
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: The Franklin Institute STEM Scholars
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: The Franklin Institute STEM Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-yes-in-the-heights-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: YES in THE HEIGHTS
+DESCRIPTION:Program\nDeadline listed as: December 1\nhttps://www.cancer.col
+ umbia.edu/education/educational-opportunities/high-school-and-undergraduat
+ e-programs/yes-heights-program\nMore deadlines: https://stdnt.xyz/#deadlin
+ es
+URL:https://www.cancer.columbia.edu/education/educational-opportunities/hig
+ h-school-and-undergraduate-programs/yes-heights-program
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: YES in THE HEIGHTS
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: YES in THE HEIGHTS
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

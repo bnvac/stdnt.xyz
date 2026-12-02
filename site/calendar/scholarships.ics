@@ -8,142 +8,6 @@ X-WR-CALDESC:Scholarship deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sch-americanism-essay-contest-fra-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Americanism Essay Contest (FRA)
-DESCRIPTION:Scholarship · Up to $5\,000\nDeadline listed as: Dec 1\nhttps:
- //www.fra.org/\nMore deadlines: https://stdnt.xyz/#deadlines
-URL:https://www.fra.org/
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Americanism Essay Contest (FRA)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Americanism Essay Contest (FRA)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-coolidge-scholarship-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Coolidge Scholarship
-DESCRIPTION:Scholarship · Full ride\nDeadline listed as: Dec 1\nhttps://co
- olidgescholars.org/\nMore deadlines: https://stdnt.xyz/#deadlines
-URL:https://coolidgescholars.org/
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Coolidge Scholarship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Coolidge Scholarship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-dell-scholars-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Dell Scholars
-DESCRIPTION:Scholarship · $20\,000\nDeadline listed as: Dec 1\nhttps://www
- .dellscholars.org/scholarship/\nMore deadlines: https://stdnt.xyz/#deadlin
- es
-URL:https://www.dellscholars.org/scholarship/
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Dell Scholars
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Dell Scholars
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-equitable-excellence-scholarship-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline in December: Equitable Excellence Scholarship
-DESCRIPTION:Scholarship · $20\,000 ($5\,000/yr)\nDeadline listed as: Mid-D
- ec (exact day varies\, check the site)\nhttps://equitable.com/foundation/e
- quitable-excellence-scholarship\nMore deadlines: https://stdnt.xyz/#deadli
- nes
-URL:https://equitable.com/foundation/equitable-excellence-scholarship
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in December: Equitable Excellence Scholarship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline in December: Equitable Excellence Scholarship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-ron-brown-scholar-program-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: Ron Brown Scholar Program
-DESCRIPTION:Scholarship · $40\,000\nDeadline listed as: Dec 1\nhttps://ron
- brown.org/\nMore deadlines: https://stdnt.xyz/#deadlines
-URL:https://ronbrown.org/
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Ron Brown Scholar Program
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Ron Brown Scholar Program
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-smart-scholarship-dod-20261201@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Deadline: SMART Scholarship (DoD)
-DESCRIPTION:Scholarship · Full ride + job\nDeadline listed as: Dec 1\nhttp
- s://www.smartscholarship.org/smart\nMore deadlines: https://stdnt.xyz/#dea
- dlines
-URL:https://www.smartscholarship.org/smart
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: SMART Scholarship (DoD)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: SMART Scholarship (DoD)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sch-burger-king-scholars-20261215@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -2165,6 +2029,142 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: Jack Kent Cooke Foundation
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-americanism-essay-contest-fra-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Americanism Essay Contest (FRA)
+DESCRIPTION:Scholarship · Up to $5\,000\nDeadline listed as: Dec 1\nhttps:
+ //www.fra.org/\nMore deadlines: https://stdnt.xyz/#deadlines
+URL:https://www.fra.org/
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Americanism Essay Contest (FRA)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Americanism Essay Contest (FRA)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-coolidge-scholarship-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Coolidge Scholarship
+DESCRIPTION:Scholarship · Full ride\nDeadline listed as: Dec 1\nhttps://co
+ olidgescholars.org/\nMore deadlines: https://stdnt.xyz/#deadlines
+URL:https://coolidgescholars.org/
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Coolidge Scholarship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Coolidge Scholarship
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-dell-scholars-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Dell Scholars
+DESCRIPTION:Scholarship · $20\,000\nDeadline listed as: Dec 1\nhttps://www
+ .dellscholars.org/scholarship/\nMore deadlines: https://stdnt.xyz/#deadlin
+ es
+URL:https://www.dellscholars.org/scholarship/
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Dell Scholars
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Dell Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-equitable-excellence-scholarship-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline in December: Equitable Excellence Scholarship
+DESCRIPTION:Scholarship · $20\,000 ($5\,000/yr)\nDeadline listed as: Mid-D
+ ec (exact day varies\, check the site)\nhttps://equitable.com/foundation/e
+ quitable-excellence-scholarship\nMore deadlines: https://stdnt.xyz/#deadli
+ nes
+URL:https://equitable.com/foundation/equitable-excellence-scholarship
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in December: Equitable Excellence Scholarship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in December: Equitable Excellence Scholarship
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-ron-brown-scholar-program-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Ron Brown Scholar Program
+DESCRIPTION:Scholarship · $40\,000\nDeadline listed as: Dec 1\nhttps://ron
+ brown.org/\nMore deadlines: https://stdnt.xyz/#deadlines
+URL:https://ronbrown.org/
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Ron Brown Scholar Program
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Ron Brown Scholar Program
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-smart-scholarship-dod-20271201@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: SMART Scholarship (DoD)
+DESCRIPTION:Scholarship · Full ride + job\nDeadline listed as: Dec 1\nhttp
+ s://www.smartscholarship.org/smart\nMore deadlines: https://stdnt.xyz/#dea
+ dlines
+URL:https://www.smartscholarship.org/smart
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SMART Scholarship (DoD)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: SMART Scholarship (DoD)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
