@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T01:01:08.280Z",
+  "updated": "2026-12-04T14:14:19.060Z",
   "source": "hackathons.hackclub.com API + curated MLH",
-  "count": 14,
+  "count": 15,
   "events": [
     {
       "name": "Pixel Forge Mega Jam",
@@ -13,19 +13,6 @@
       "country": "Worldwide",
       "cc": "",
       "format": "online",
-      "source": "Hack Club",
-      "hs": true
-    },
-    {
-      "name": "Hack The Rex",
-      "url": "https://www.hacktherex.com/",
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "city": "Etobicoke",
-      "region": "Ontario",
-      "country": "Canada",
-      "cc": "CA",
-      "format": "in-person",
       "source": "Hack Club",
       "hs": true
     },
@@ -43,10 +30,36 @@
       "hs": true
     },
     {
+      "name": "Syntax Hacks 2026",
+      "url": "https://www.syntaxhacks.org",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "city": "",
+      "region": "",
+      "country": "Worldwide",
+      "cc": "",
+      "format": "online",
+      "source": "Hack Club",
+      "hs": true
+    },
+    {
       "name": "Cosmo Hacks",
       "url": "https://www.cosmohacks.com/",
       "start": "2026-12-18",
       "end": "2026-12-21",
+      "city": "",
+      "region": "",
+      "country": "Worldwide",
+      "cc": "",
+      "format": "online",
+      "source": "Hack Club",
+      "hs": true
+    },
+    {
+      "name": "NextGen STEM Hackathon",
+      "url": "https://www.nextgenstem.xyz/",
+      "start": "2026-12-26",
+      "end": "2027-01-02",
       "city": "",
       "region": "",
       "country": "Worldwide",
