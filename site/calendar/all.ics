@@ -9,28 +9,6 @@ X-WR-CALDESC:Scholarship\, program\, competition and financial-aid deadline
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:prog-partnership-for-scientific-inquiry-20261205@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Deadline: Partnership for Scientific Inquiry
-DESCRIPTION:Program\nDeadline listed as: December 5\nhttps://www.psiprogram
- ohsu.com/\nMore deadlines: https://stdnt.xyz/#deadlines
-URL:https://www.psiprogramohsu.com/
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Partnership for Scientific Inquiry
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Partnership for Scientific Inquiry
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:prog-leda-scholars-20261210@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -5276,6 +5254,28 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: YES in THE HEIGHTS
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-partnership-for-scientific-inquiry-20271205@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Deadline: Partnership for Scientific Inquiry
+DESCRIPTION:Program\nDeadline listed as: December 5\nhttps://www.psiprogram
+ ohsu.com/\nMore deadlines: https://stdnt.xyz/#deadlines
+URL:https://www.psiprogramohsu.com/
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Partnership for Scientific Inquiry
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Partnership for Scientific Inquiry
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
