@@ -1,21 +1,8 @@
 {
-  "updated": "2026-12-04T14:14:19.060Z",
+  "updated": "2026-12-08T17:34:47.784Z",
   "source": "hackathons.hackclub.com API + curated MLH",
-  "count": 15,
+  "count": 14,
   "events": [
-    {
-      "name": "Pixel Forge Mega Jam",
-      "url": "https://pixelforgejam.org/",
-      "start": "2026-11-28",
-      "end": "2026-12-08",
-      "city": "",
-      "region": "",
-      "country": "Worldwide",
-      "cc": "",
-      "format": "online",
-      "source": "Hack Club",
-      "hs": true
-    },
     {
       "name": "Hack Peel",
       "url": "https://hackpeel.ca",
