@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T17:34:47.784Z",
+  "updated": "2026-12-10T21:53:04.399Z",
   "source": "hackathons.hackclub.com API + curated MLH",
-  "count": 14,
+  "count": 15,
   "events": [
     {
       "name": "Hack Peel",
@@ -39,6 +39,19 @@
       "country": "Worldwide",
       "cc": "",
       "format": "online",
+      "source": "Hack Club",
+      "hs": true
+    },
+    {
+      "name": "Godawari Hacks 2.0",
+      "url": "https://hack.godawari.edu.np",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "city": "Īṭahari̇̄",
+      "region": "Province 1",
+      "country": "Nepal",
+      "cc": "NP",
+      "format": "in-person",
       "source": "Hack Club",
       "hs": true
     },
