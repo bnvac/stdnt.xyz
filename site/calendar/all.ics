@@ -9,31 +9,6 @@ X-WR-CALDESC:Scholarship\, program\, competition and financial-aid deadline
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:prog-leda-scholars-20261210@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: LEDA Scholars
-DESCRIPTION:Program · Free (Fully funded including travel)\nDeadline liste
- d as: Part 1: December 10 | Part 2: Late February\nhttps://ledascholars.or
- g/our-program/leda-scholars-program/recruitment-admissions/apply/\nMore de
- adlines: https://stdnt.xyz/#deadlines
-URL:https://ledascholars.org/our-program/leda-scholars-program/recruitment-
- admissions/apply/
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: LEDA Scholars
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: LEDA Scholars
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sch-burger-king-scholars-20261215@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261215
@@ -5276,6 +5251,31 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: Partnership for Scientific Inquiry
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-leda-scholars-20271210@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Deadline: LEDA Scholars
+DESCRIPTION:Program · Free (Fully funded including travel)\nDeadline liste
+ d as: Part 1: December 10 | Part 2: Late February\nhttps://ledascholars.or
+ g/our-program/leda-scholars-program/recruitment-admissions/apply/\nMore de
+ adlines: https://stdnt.xyz/#deadlines
+URL:https://ledascholars.org/our-program/leda-scholars-program/recruitment-
+ admissions/apply/
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: LEDA Scholars
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: LEDA Scholars
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
