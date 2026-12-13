@@ -1,21 +1,8 @@
 {
-  "updated": "2026-12-10T21:53:04.399Z",
+  "updated": "2026-12-13T20:49:19.724Z",
   "source": "hackathons.hackclub.com API + curated MLH",
-  "count": 15,
+  "count": 14,
   "events": [
-    {
-      "name": "Hack Peel",
-      "url": "https://hackpeel.ca",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "city": "Mississauga",
-      "region": "Ontario",
-      "country": "Canada",
-      "cc": "CA",
-      "format": "in-person",
-      "source": "Hack Club",
-      "hs": true
-    },
     {
       "name": "Syntax Hacks 2026",
       "url": "https://www.syntaxhacks.org",
