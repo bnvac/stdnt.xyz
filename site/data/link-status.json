@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-08T02:45:50.910Z",
+  "updated": "2026-12-15T10:29:26.038Z",
   "checked": 637,
   "dead": [
     "https://mathcamp.simis.cn/index.html",
+    "https://www.nacloweb.org/",
     "https://www.redcrossblood.org/hosting-a-blood-drive/leaders-save-lives.html",
     "https://www.spaceappschallenge.org/"
   ],
   "suspect": [
-    "https://www.nacloweb.org/"
+    "https://k12stem.engineering.nyu.edu/programs/sparc"
   ]
 }
