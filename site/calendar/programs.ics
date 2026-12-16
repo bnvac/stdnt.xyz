@@ -8,29 +8,6 @@ X-WR-CALDESC:STEM summer program and internship deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:prog-mit-womens-technology-program-wtp-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: MIT Women’s Technology Program (WTP)
-DESCRIPTION:Program · Free for family income under $120k\nDeadline listed 
- as: December 15\nhttps://wtp.mit.edu/\nMore deadlines: https://stdnt.xyz/#
- deadlines
-URL:https://wtp.mit.edu/
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:prog-aspirnaut-summer-research-internship-20270101@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -2582,6 +2559,29 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: LEDA Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-mit-womens-technology-program-wtp-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: MIT Women’s Technology Program (WTP)
+DESCRIPTION:Program · Free for family income under $120k\nDeadline listed 
+ as: December 15\nhttps://wtp.mit.edu/\nMore deadlines: https://stdnt.xyz/#
+ deadlines
+URL:https://wtp.mit.edu/
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

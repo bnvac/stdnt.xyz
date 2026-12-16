@@ -8,29 +8,6 @@ X-WR-CALDESC:Academic competition deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:comp-mathcounts-competition-series-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: MATHCOUNTS Competition Series
-DESCRIPTION:Competition · Team or solo\nDeadline listed as: Dec 15\nhttps:
- //www.mathcounts.org/programs/mathcounts-competition-series\nMore deadline
- s: https://stdnt.xyz/#deadlines
-URL:https://www.mathcounts.org/programs/mathcounts-competition-series
-CATEGORIES:Competition
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MATHCOUNTS Competition Series
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MATHCOUNTS Competition Series
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:comp-naclo-linguistics-20270101@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -398,6 +375,29 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline in December: Scholastic Art & Writing Awards
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:comp-mathcounts-competition-series-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: MATHCOUNTS Competition Series
+DESCRIPTION:Competition · Team or solo\nDeadline listed as: Dec 15\nhttps:
+ //www.mathcounts.org/programs/mathcounts-competition-series\nMore deadline
+ s: https://stdnt.xyz/#deadlines
+URL:https://www.mathcounts.org/programs/mathcounts-competition-series
+CATEGORIES:Competition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MATHCOUNTS Competition Series
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MATHCOUNTS Competition Series
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

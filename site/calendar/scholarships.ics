@@ -8,52 +8,6 @@ X-WR-CALDESC:Scholarship deadlines from stdnt.xyz.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sch-burger-king-scholars-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Burger King Scholars
-DESCRIPTION:Scholarship · Up to $60\,000\nDeadline listed as: Dec 15\nhttp
- s://www.burgerkingfoundation.org/programs/burger-king-sm-scholars\nMore de
- adlines: https://stdnt.xyz/#deadlines
-URL:https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Burger King Scholars
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Burger King Scholars
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-working-student-scholarship-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Working Student Scholarship
-DESCRIPTION:Scholarship · $1\,000\nDeadline listed as: Dec 15\nhttps://www
- .google.com/search?q=working%20student%20scholarship\nMore deadlines: http
- s://stdnt.xyz/#deadlines
-URL:https://www.google.com/search?q=working%20student%20scholarship
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Working Student Scholarship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Working Student Scholarship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sch-sallie-mae-scholarship-20261231@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -2165,6 +2119,52 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: SMART Scholarship (DoD)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-burger-king-scholars-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: Burger King Scholars
+DESCRIPTION:Scholarship · Up to $60\,000\nDeadline listed as: Dec 15\nhttp
+ s://www.burgerkingfoundation.org/programs/burger-king-sm-scholars\nMore de
+ adlines: https://stdnt.xyz/#deadlines
+URL:https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Burger King Scholars
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Burger King Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-working-student-scholarship-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: Working Student Scholarship
+DESCRIPTION:Scholarship · $1\,000\nDeadline listed as: Dec 15\nhttps://www
+ .google.com/search?q=working%20student%20scholarship\nMore deadlines: http
+ s://stdnt.xyz/#deadlines
+URL:https://www.google.com/search?q=working%20student%20scholarship
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Working Student Scholarship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Working Student Scholarship
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

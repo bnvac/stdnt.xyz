@@ -9,98 +9,6 @@ X-WR-CALDESC:Scholarship\, program\, competition and financial-aid deadline
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sch-burger-king-scholars-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Burger King Scholars
-DESCRIPTION:Scholarship · Up to $60\,000\nDeadline listed as: Dec 15\nhttp
- s://www.burgerkingfoundation.org/programs/burger-king-sm-scholars\nMore de
- adlines: https://stdnt.xyz/#deadlines
-URL:https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Burger King Scholars
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Burger King Scholars
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:comp-mathcounts-competition-series-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: MATHCOUNTS Competition Series
-DESCRIPTION:Competition · Team or solo\nDeadline listed as: Dec 15\nhttps:
- //www.mathcounts.org/programs/mathcounts-competition-series\nMore deadline
- s: https://stdnt.xyz/#deadlines
-URL:https://www.mathcounts.org/programs/mathcounts-competition-series
-CATEGORIES:Competition
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MATHCOUNTS Competition Series
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MATHCOUNTS Competition Series
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:prog-mit-womens-technology-program-wtp-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: MIT Women’s Technology Program (WTP)
-DESCRIPTION:Program · Free for family income under $120k\nDeadline listed 
- as: December 15\nhttps://wtp.mit.edu/\nMore deadlines: https://stdnt.xyz/#
- deadlines
-URL:https://wtp.mit.edu/
-CATEGORIES:Program
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sch-working-student-scholarship-20261215@stdnt.xyz
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Deadline: Working Student Scholarship
-DESCRIPTION:Scholarship · $1\,000\nDeadline listed as: Dec 15\nhttps://www
- .google.com/search?q=working%20student%20scholarship\nMore deadlines: http
- s://stdnt.xyz/#deadlines
-URL:https://www.google.com/search?q=working%20student%20scholarship
-CATEGORIES:Scholarship
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Working Student Scholarship
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Deadline: Working Student Scholarship
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sch-sallie-mae-scholarship-20261231@stdnt.xyz
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -5276,6 +5184,98 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Deadline: LEDA Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-burger-king-scholars-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: Burger King Scholars
+DESCRIPTION:Scholarship · Up to $60\,000\nDeadline listed as: Dec 15\nhttp
+ s://www.burgerkingfoundation.org/programs/burger-king-sm-scholars\nMore de
+ adlines: https://stdnt.xyz/#deadlines
+URL:https://www.burgerkingfoundation.org/programs/burger-king-sm-scholars
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Burger King Scholars
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Burger King Scholars
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:comp-mathcounts-competition-series-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: MATHCOUNTS Competition Series
+DESCRIPTION:Competition · Team or solo\nDeadline listed as: Dec 15\nhttps:
+ //www.mathcounts.org/programs/mathcounts-competition-series\nMore deadline
+ s: https://stdnt.xyz/#deadlines
+URL:https://www.mathcounts.org/programs/mathcounts-competition-series
+CATEGORIES:Competition
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MATHCOUNTS Competition Series
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MATHCOUNTS Competition Series
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prog-mit-womens-technology-program-wtp-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: MIT Women’s Technology Program (WTP)
+DESCRIPTION:Program · Free for family income under $120k\nDeadline listed 
+ as: December 15\nhttps://wtp.mit.edu/\nMore deadlines: https://stdnt.xyz/#
+ deadlines
+URL:https://wtp.mit.edu/
+CATEGORIES:Program
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: MIT Women’s Technology Program (WTP)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sch-working-student-scholarship-20271215@stdnt.xyz
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Deadline: Working Student Scholarship
+DESCRIPTION:Scholarship · $1\,000\nDeadline listed as: Dec 15\nhttps://www
+ .google.com/search?q=working%20student%20scholarship\nMore deadlines: http
+ s://stdnt.xyz/#deadlines
+URL:https://www.google.com/search?q=working%20student%20scholarship
+CATEGORIES:Scholarship
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Working Student Scholarship
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline: Working Student Scholarship
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
